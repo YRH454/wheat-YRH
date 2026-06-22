@@ -1,0 +1,91 @@
+Date : 2025-03-30 08:34:44
+Directory : d:\code\bs\project
+Total : 38 files,  6154 codes, 419 comments, 845 blanks, all 7418 lines
+
+Languages
++------------------+------------+------------+------------+------------+------------+
+| language         | files      | code       | comment    | blank      | total      |
++------------------+------------+------------+------------+------------+------------+
+| vue              |          7 |      3,327 |         44 |        498 |      3,869 |
+| JavaScript       |         24 |      1,498 |        311 |        255 |      2,064 |
+| Log              |          1 |        569 |          0 |          8 |        577 |
+| JSON             |          2 |        408 |          0 |          0 |        408 |
+| Python           |          2 |        348 |         63 |         84 |        495 |
+| pip requirements |          1 |          3 |          1 |          0 |          4 |
+| Properties       |          1 |          1 |          0 |          0 |          1 |
++------------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                              | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                 |         38 |      6,154 |        419 |        845 |      7,418 |
+| ai                                                                |          4 |        920 |         64 |         92 |      1,076 |
+| ai\logs                                                           |          1 |        569 |          0 |          8 |        577 |
+| ai\qa                                                             |          3 |        351 |         64 |         84 |        499 |
+| ai\qa (Files)                                                     |          1 |          3 |          1 |          0 |          4 |
+| ai\qa\src                                                         |          2 |        348 |         63 |         84 |        495 |
+| ai\qa\src (Files)                                                 |          1 |        116 |         14 |         24 |        154 |
+| ai\qa\src\modules                                                 |          1 |        232 |         49 |         60 |        341 |
+| backend                                                           |         21 |      1,768 |        272 |        235 |      2,275 |
+| backend (Files)                                                   |          4 |        441 |         14 |         13 |        468 |
+| backend\controllers                                               |          3 |        738 |        100 |        109 |        947 |
+| backend\middleware                                                |          4 |        109 |         46 |         30 |        185 |
+| backend\models                                                    |          3 |        160 |          7 |         12 |        179 |
+| backend\routes                                                    |          3 |        145 |         22 |         29 |        196 |
+| backend\utils                                                     |          4 |        175 |         83 |         42 |        300 |
+| frontend                                                          |         13 |      3,466 |         83 |        518 |      4,067 |
+| frontend (Files)                                                  |          1 |          1 |          0 |          0 |          1 |
+| frontend\src                                                      |         12 |      3,465 |         83 |        518 |      4,066 |
+| frontend\src (Files)                                              |          1 |          5 |          6 |          3 |         14 |
+| frontend\src\components                                           |          1 |         12 |          0 |          0 |         12 |
+| frontend\src\router                                               |          1 |         18 |          0 |          0 |         18 |
+| frontend\src\services                                             |          1 |          2 |          0 |          0 |          2 |
+| frontend\src\utils                                                |          2 |        113 |         33 |         17 |        163 |
+| frontend\src\views                                                |          6 |      3,315 |         44 |        498 |      3,857 |
++-------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------+------------------+------------+------------+------------+------------+
+| filename                                                          | language         | code       | comment    | blank      | total      |
++-------------------------------------------------------------------+------------------+------------+------------+------------+------------+
+| d:\code\bs\project\ai\logs\qa_system_20250329.log                 | Log              |        569 |          0 |          8 |        577 |
+| d:\code\bs\project\ai\qa\requirements.txt                         | pip requirements |          3 |          1 |          0 |          4 |
+| d:\code\bs\project\ai\qa\src\main.py                              | Python           |        116 |         14 |         24 |        154 |
+| d:\code\bs\project\ai\qa\src\modules\pest_detector.py             | Python           |        232 |         49 |         60 |        341 |
+| d:\code\bs\project\backend\config.js                              | JavaScript       |         18 |         10 |         10 |         38 |
+| d:\code\bs\project\backend\controllers\authController.js          | JavaScript       |         35 |          6 |          3 |         44 |
+| d:\code\bs\project\backend\controllers\pestDetectionController.js | JavaScript       |        518 |         65 |         78 |        661 |
+| d:\code\bs\project\backend\controllers\userController.js          | JavaScript       |        185 |         29 |         28 |        242 |
+| d:\code\bs\project\backend\middleware\activity.js                 | JavaScript       |         33 |         12 |          5 |         50 |
+| d:\code\bs\project\backend\middleware\advancedResults.js          | JavaScript       |         50 |         18 |         17 |         85 |
+| d:\code\bs\project\backend\middleware\async.js                    | JavaScript       |          3 |          6 |          1 |         10 |
+| d:\code\bs\project\backend\middleware\error.js                    | JavaScript       |         23 |         10 |          7 |         40 |
+| d:\code\bs\project\backend\models\PestDetection.js                | JavaScript       |        119 |          6 |          9 |        134 |
+| d:\code\bs\project\backend\models\User.js                         | JavaScript       |         14 |          0 |          0 |         14 |
+| d:\code\bs\project\backend\models\UserActivity.js                 | JavaScript       |         27 |          1 |          3 |         31 |
+| d:\code\bs\project\backend\package-lock.json                      | JSON             |        405 |          0 |          0 |        405 |
+| d:\code\bs\project\backend\package.json                           | JSON             |          3 |          0 |          0 |          3 |
+| d:\code\bs\project\backend\routes\pestDetection.js                | JavaScript       |         33 |          5 |          9 |         47 |
+| d:\code\bs\project\backend\routes\pestDetectionRoutes.js          | JavaScript       |         73 |         11 |         12 |         96 |
+| d:\code\bs\project\backend\routes\users.js                        | JavaScript       |         39 |          6 |          8 |         53 |
+| d:\code\bs\project\backend\server.js                              | JavaScript       |         15 |          4 |          3 |         22 |
+| d:\code\bs\project\backend\utils\errorResponse.js                 | JavaScript       |          7 |          4 |          1 |         12 |
+| d:\code\bs\project\backend\utils\fileUpload.js                    | JavaScript       |         47 |         13 |         10 |         70 |
+| d:\code\bs\project\backend\utils\pestTypeUtils.js                 | JavaScript       |         40 |         19 |          5 |         64 |
+| d:\code\bs\project\backend\utils\textFormatter.js                 | JavaScript       |         81 |         47 |         26 |        154 |
+| d:\code\bs\project\frontend\.env                                  | Properties       |          1 |          0 |          0 |          1 |
+| d:\code\bs\project\frontend\src\components\NavBar.vue             | vue              |         12 |          0 |          0 |         12 |
+| d:\code\bs\project\frontend\src\config.js                         | JavaScript       |          5 |          6 |          3 |         14 |
+| d:\code\bs\project\frontend\src\router\index.js                   | JavaScript       |         18 |          0 |          0 |         18 |
+| d:\code\bs\project\frontend\src\services\api.js                   | JavaScript       |          2 |          0 |          0 |          2 |
+| d:\code\bs\project\frontend\src\utils\api.js                      | JavaScript       |         73 |         14 |         12 |         99 |
+| d:\code\bs\project\frontend\src\utils\pestTypeUtils.js            | JavaScript       |         40 |         19 |          5 |         64 |
+| d:\code\bs\project\frontend\src\views\PestDetectionDetail.vue     | vue              |        568 |          9 |         69 |        646 |
+| d:\code\bs\project\frontend\src\views\PestDetectionDetailView.vue | vue              |        949 |         11 |        157 |      1,117 |
+| d:\code\bs\project\frontend\src\views\PestDetectionView.vue       | vue              |        581 |          9 |         94 |        684 |
+| d:\code\bs\project\frontend\src\views\SensorDetailView.vue        | vue              |         22 |          0 |          2 |         24 |
+| d:\code\bs\project\frontend\src\views\SensorsView.vue             | vue              |          4 |          0 |          0 |          4 |
+| d:\code\bs\project\frontend\src\views\UserProfileView.vue         | vue              |      1,191 |         15 |        176 |      1,382 |
+| Total                                                             |                  |      6,154 |        419 |        845 |      7,418 |
++-------------------------------------------------------------------+------------------+------------+------------+------------+------------+

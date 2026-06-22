@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="wheat-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6c35c" />
+      <stop offset="100%" stop-color="#c4a43d" />
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="#f9f7f2" />
+  <g transform="translate(128, 80) scale(0.5)">
+    <!-- 小麦茎 -->
+    <path d="M256 512c-10 0-18-8-18-18V128c0-10 8-18 18-18s18 8 18 18v366c0 10-8 18-18 18z" fill="#4a7c59"/>
+    
+    <!-- 小麦穗 - 左侧 -->
+    <path d="M256 128c-40 0-72-32-72-72S216 0 256 0" fill="none" stroke="url(#wheat-gradient)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M256 158c-50 0-90-40-90-90s40-90 90-90" fill="none" stroke="url(#wheat-gradient)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M256 188c-60 0-108-48-108-108S196 0 256 0" fill="none" stroke="url(#wheat-gradient)" stroke-width="16" stroke-linecap="round"/>
+    
+    <!-- 小麦穗 - 右侧 -->
+    <path d="M256 128c40 0 72-32 72-72S296 0 256 0" fill="none" stroke="url(#wheat-gradient)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M256 158c50 0 90-40 90-90s-40-90-90-90" fill="none" stroke="url(#wheat-gradient)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M256 188c60 0 108-48 108-108S316 0 256 0" fill="none" stroke="url(#wheat-gradient)" stroke-width="16" stroke-linecap="round"/>
+    
+    <!-- 小麦粒 -->
+    <circle cx="256" cy="60" r="12" fill="#e6c35c"/>
+    <circle cx="226" cy="70" r="10" fill="#e6c35c"/>
+    <circle cx="286" cy="70" r="10" fill="#e6c35c"/>
+    <circle cx="206" cy="90" r="8" fill="#e6c35c"/>
+    <circle cx="306" cy="90" r="8" fill="#e6c35c"/>
+  </g>
+</svg> 

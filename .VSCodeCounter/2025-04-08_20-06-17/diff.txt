@@ -1,0 +1,66 @@
+Date : 2025-04-08 20:06:17
+Directory : d:\code\bs\project
+Total : 17 files,  2713 codes, -5 comments, 89 blanks, all 2797 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| XML        |          5 |      1,713 |          0 |         19 |      1,732 |
+| Log        |          2 |        798 |          0 |          9 |        807 |
+| vue        |          2 |        144 |         -5 |         28 |        167 |
+| Markdown   |          1 |         80 |          0 |         33 |        113 |
+| JavaScript |          1 |          4 |          0 |          0 |          4 |
+| YAML       |          3 |          4 |          0 |          0 |          4 |
+| JSON       |          1 |          1 |          0 |          0 |          1 |
+| CSV        |          2 |        -31 |          0 |          0 |        -31 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                      | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                         |         17 |      2,713 |         -5 |         89 |      2,797 |
+| ai                                                        |         12 |      2,484 |          0 |         28 |      2,512 |
+| ai\logs                                                   |          2 |        798 |          0 |          9 |        807 |
+| ai\pest                                                   |         10 |      1,686 |          0 |         19 |      1,705 |
+| ai\pest\data                                              |          1 |          4 |          0 |          0 |          4 |
+| ai\pest\data\datasets                                     |          1 |          4 |          0 |          0 |          4 |
+| ai\pest\exp                                               |          4 |    -65,130 |          0 |       -165 |    -65,295 |
+| ai\pest\exp (Files)                                       |          2 |       -238 |          0 |         -2 |       -240 |
+| ai\pest\exp1                                              |          4 |     66,279 |          0 |        180 |     66,459 |
+| ai\pest\exp1 (Files)                                      |          2 |        207 |          0 |          2 |        209 |
+| ai\pest\exp1\weights                                      |          2 |     66,072 |          0 |        178 |     66,250 |
+| ai\pest\exp\weights                                       |          2 |    -64,892 |          0 |       -163 |    -65,055 |
+| ai\pest\model                                             |          1 |        533 |          0 |          4 |        537 |
+| frontend                                                  |          5 |        229 |         -5 |         61 |        285 |
+| frontend (Files)                                          |          2 |         81 |          0 |         33 |        114 |
+| frontend\src                                              |          3 |        148 |         -5 |         28 |        171 |
+| frontend\src\components                                   |          1 |         22 |          0 |          6 |         28 |
+| frontend\src\utils                                        |          1 |          4 |          0 |          0 |          4 |
+| frontend\src\views                                        |          1 |        122 |         -5 |         22 |        139 |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                                  | language   | code       | comment    | blank      | total      |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| d:\code\bs\project\ai\logs\qa_system_20250330.log         | Log        |          0 |          0 |          1 |          1 |
+| d:\code\bs\project\ai\logs\qa_system_20250408.log         | Log        |        798 |          0 |          8 |        806 |
+| d:\code\bs\project\ai\pest\data\datasets\dataset.yaml     | YAML       |          4 |          0 |          0 |          4 |
+| d:\code\bs\project\ai\pest\exp1\args.yaml                 | YAML       |        106 |          0 |          1 |        107 |
+| d:\code\bs\project\ai\pest\exp1\results.csv               | CSV        |        101 |          0 |          1 |        102 |
+| d:\code\bs\project\ai\pest\exp1\weights\best.pt           | XML        |     33,036 |          0 |         89 |     33,125 |
+| d:\code\bs\project\ai\pest\exp1\weights\last.pt           | XML        |     33,036 |          0 |         89 |     33,125 |
+| d:\code\bs\project\ai\pest\exp\args.yaml                  | YAML       |       -106 |          0 |         -1 |       -107 |
+| d:\code\bs\project\ai\pest\exp\results.csv                | CSV        |       -132 |          0 |         -1 |       -133 |
+| d:\code\bs\project\ai\pest\exp\weights\best.pt            | XML        |    -32,503 |          0 |        -85 |    -32,588 |
+| d:\code\bs\project\ai\pest\exp\weights\last.pt            | XML        |    -32,389 |          0 |        -78 |    -32,467 |
+| d:\code\bs\project\ai\pest\model\best.pt                  | XML        |        533 |          0 |          4 |        537 |
+| d:\code\bs\project\frontend\SASS-MIGRATION-GUIDE.md       | Markdown   |         80 |          0 |         33 |        113 |
+| d:\code\bs\project\frontend\package.json                  | JSON       |          1 |          0 |          0 |          1 |
+| d:\code\bs\project\frontend\src\components\NavBar.vue     | vue        |         22 |          0 |          6 |         28 |
+| d:\code\bs\project\frontend\src\utils\pestTypeUtils.js    | JavaScript |          4 |          0 |          0 |          4 |
+| d:\code\bs\project\frontend\src\views\UserProfileView.vue | vue        |        122 |         -5 |         22 |        139 |
+| Total                                                     |            |      2,713 |         -5 |         89 |      2,797 |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+

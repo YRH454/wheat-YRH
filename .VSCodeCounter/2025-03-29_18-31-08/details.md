@@ -1,0 +1,165 @@
+# Details
+
+Date : 2025-03-29 18:31:08
+
+Directory d:\\code\\bs\\project
+
+Total : 150 files,  200155 codes, 1189 comments, 4724 blanks, all 206068 lines
+
+[Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
+
+## Files
+| filename | language | code | comment | blank | total |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| [ai/logs/qa\_system\_20250327.log](/ai/logs/qa_system_20250327.log) | Log | 943 | 0 | 12 | 955 |
+| [ai/logs/qa\_system\_20250328.log](/ai/logs/qa_system_20250328.log) | Log | 2,271 | 0 | 26 | 2,297 |
+| [ai/logs/rag\_evaluation\_20250327\_142801.csv](/ai/logs/rag_evaluation_20250327_142801.csv) | CSV | 271 | 0 | 1 | 272 |
+| [ai/pest/README.md](/ai/pest/README.md) | Markdown | 75 | 0 | 26 | 101 |
+| [ai/pest/data/datasets/dataset.yaml](/ai/pest/data/datasets/dataset.yaml) | YAML | 15 | 0 | 1 | 16 |
+| [ai/pest/exp/args.yaml](/ai/pest/exp/args.yaml) | YAML | 106 | 0 | 1 | 107 |
+| [ai/pest/exp/results.csv](/ai/pest/exp/results.csv) | CSV | 132 | 0 | 1 | 133 |
+| [ai/pest/exp/weights/best.pt](/ai/pest/exp/weights/best.pt) | XML | 32,503 | 0 | 85 | 32,588 |
+| [ai/pest/exp/weights/last.pt](/ai/pest/exp/weights/last.pt) | XML | 32,389 | 0 | 78 | 32,467 |
+| [ai/pest/model/best.pt](/ai/pest/model/best.pt) | XML | 32,503 | 0 | 85 | 32,588 |
+| [ai/pest/src/README.md](/ai/pest/src/README.md) | Markdown | 151 | 0 | 61 | 212 |
+| [ai/pest/src/dataset\_split.py](/ai/pest/src/dataset_split.py) | Python | 194 | 38 | 45 | 277 |
+| [ai/pest/src/train.py](/ai/pest/src/train.py) | Python | 484 | 68 | 107 | 659 |
+| [ai/pest/src/yolov8n.pt](/ai/pest/src/yolov8n.pt) | XML | 42,848 | 0 | 229 | 43,077 |
+| [ai/qa/FARMING\_GUIDE.md](/ai/qa/FARMING_GUIDE.md) | Markdown | 163 | 0 | 25 | 188 |
+| [ai/qa/README.md](/ai/qa/README.md) | Markdown | 155 | 0 | 31 | 186 |
+| [ai/qa/data/labels.json](/ai/qa/data/labels.json) | JSON | 2 | 0 | 1 | 3 |
+| [ai/qa/data/processed/all\_qa.csv](/ai/qa/data/processed/all_qa.csv) | CSV | 1,546 | 0 | 90 | 1,636 |
+| [ai/qa/data/processed/其他\_qa.csv](/ai/qa/data/processed/%E5%85%B6%E4%BB%96_qa.csv) | CSV | 108 | 0 | 8 | 116 |
+| [ai/qa/data/processed/农机管理\_qa.csv](/ai/qa/data/processed/%E5%86%9C%E6%9C%BA%E7%AE%A1%E7%90%86_qa.csv) | CSV | 27 | 0 | 2 | 29 |
+| [ai/qa/data/processed/小麦品种管理\_qa.csv](/ai/qa/data/processed/%E5%B0%8F%E9%BA%A6%E5%93%81%E7%A7%8D%E7%AE%A1%E7%90%86_qa.csv) | CSV | 796 | 0 | 8 | 804 |
+| [ai/qa/data/processed/栽培技术管理\_qa.csv](/ai/qa/data/processed/%E6%A0%BD%E5%9F%B9%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86_qa.csv) | CSV | 179 | 0 | 24 | 203 |
+| [ai/qa/data/processed/气候管理\_qa.csv](/ai/qa/data/processed/%E6%B0%94%E5%80%99%E7%AE%A1%E7%90%86_qa.csv) | CSV | 72 | 0 | 8 | 80 |
+| [ai/qa/data/processed/生产质量管理\_qa.csv](/ai/qa/data/processed/%E7%94%9F%E4%BA%A7%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86_qa.csv) | CSV | 10 | 0 | 1 | 11 |
+| [ai/qa/data/processed/病虫草害管理\_qa.csv](/ai/qa/data/processed/%E7%97%85%E8%99%AB%E8%8D%89%E5%AE%B3%E7%AE%A1%E7%90%86_qa.csv) | CSV | 360 | 0 | 44 | 404 |
+| [ai/qa/logs/qa\_system\_20250304.log](/ai/qa/logs/qa_system_20250304.log) | Log | 320 | 0 | 12 | 332 |
+| [ai/qa/logs/qa\_system\_20250305.log](/ai/qa/logs/qa_system_20250305.log) | Log | 2,323 | 0 | 44 | 2,367 |
+| [ai/qa/logs/qa\_system\_20250306.log](/ai/qa/logs/qa_system_20250306.log) | Log | 0 | 0 | 1 | 1 |
+| [ai/qa/logs/qa\_system\_20250309.log](/ai/qa/logs/qa_system_20250309.log) | Log | 2,094 | 0 | 21 | 2,115 |
+| [ai/qa/logs/qa\_system\_20250312.log](/ai/qa/logs/qa_system_20250312.log) | Log | 3,411 | 0 | 53 | 3,464 |
+| [ai/qa/logs/qa\_system\_20250318.log](/ai/qa/logs/qa_system_20250318.log) | Log | 536 | 0 | 10 | 546 |
+| [ai/qa/logs/qa\_system\_20250327.log](/ai/qa/logs/qa_system_20250327.log) | Log | 208 | 0 | 3 | 211 |
+| [ai/qa/models/bert\_cache/models--bert-base-chinese/.no\_exist/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/added\_tokens.json](/ai/qa/models/bert_cache/models--bert-base-chinese/.no_exist/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/added_tokens.json) | JSON | 0 | 0 | 1 | 1 |
+| [ai/qa/models/bert\_cache/models--bert-base-chinese/.no\_exist/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/special\_tokens\_map.json](/ai/qa/models/bert_cache/models--bert-base-chinese/.no_exist/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/special_tokens_map.json) | JSON | 0 | 0 | 1 | 1 |
+| [ai/qa/models/bert\_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/config.json](/ai/qa/models/bert_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/config.json) | JSON | 25 | 0 | 1 | 26 |
+| [ai/qa/models/bert\_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/tokenizer.json](/ai/qa/models/bert_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/tokenizer.json) | JSON | 1 | 0 | 0 | 1 |
+| [ai/qa/models/bert\_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/tokenizer\_config.json](/ai/qa/models/bert_cache/models--bert-base-chinese/snapshots/c30a6ed22ab4564dc1e3b2ecbf6e766b0611a33f/tokenizer_config.json) | JSON | 1 | 0 | 0 | 1 |
+| [ai/qa/models/label\_encoder.json](/ai/qa/models/label_encoder.json) | JSON | 1 | 0 | 0 | 1 |
+| [ai/qa/models/tokenizer\_cache/models--THUDM--chatglm3-6b/snapshots/e9e0406d062cdb887444fe5bd546833920abd4ac/tokenization\_chatglm.py](/ai/qa/models/tokenizer_cache/models--THUDM--chatglm3-6b/snapshots/e9e0406d062cdb887444fe5bd546833920abd4ac/tokenization_chatglm.py) | Python | 267 | 4 | 60 | 331 |
+| [ai/qa/models/tokenizer\_cache/models--THUDM--chatglm3-6b/snapshots/e9e0406d062cdb887444fe5bd546833920abd4ac/tokenizer\_config.json](/ai/qa/models/tokenizer_cache/models--THUDM--chatglm3-6b/snapshots/e9e0406d062cdb887444fe5bd546833920abd4ac/tokenizer_config.json) | JSON | 52 | 0 | 1 | 53 |
+| [ai/qa/requirements.txt](/ai/qa/requirements.txt) | pip requirements | 12 | 0 | 0 | 12 |
+| [ai/qa/run\_test.py](/ai/qa/run_test.py) | Python | 8 | 2 | 2 | 12 |
+| [ai/qa/src/\_\_init\_\_.py](/ai/qa/src/__init__.py) | Python | 3 | 0 | 0 | 3 |
+| [ai/qa/src/main.py](/ai/qa/src/main.py) | Python | 302 | 32 | 52 | 386 |
+| [ai/qa/src/modules/database.py](/ai/qa/src/modules/database.py) | Python | 91 | 4 | 9 | 104 |
+| [ai/qa/src/modules/llm\_api.py](/ai/qa/src/modules/llm_api.py) | Python | 375 | 69 | 82 | 526 |
+| [ai/qa/src/modules/prompts.py](/ai/qa/src/modules/prompts.py) | Python | 20 | 1 | 6 | 27 |
+| [ai/qa/src/modules/question\_classifier.py](/ai/qa/src/modules/question_classifier.py) | Python | 110 | 11 | 17 | 138 |
+| [ai/qa/src/modules/semantic\_matcher.py](/ai/qa/src/modules/semantic_matcher.py) | Python | 618 | 111 | 152 | 881 |
+| [ai/qa/src/modules/soil\_predictor.py](/ai/qa/src/modules/soil_predictor.py) | Python | 106 | 19 | 26 | 151 |
+| [ai/qa/src/process\_qa.py](/ai/qa/src/process_qa.py) | Python | 139 | 28 | 32 | 199 |
+| [ai/qa/src/templates/test.html](/ai/qa/src/templates/test.html) | HTML | 141 | 3 | 10 | 154 |
+| [ai/qa/src/test\_app.py](/ai/qa/src/test_app.py) | Python | 100 | 10 | 22 | 132 |
+| [ai/qa/src/train\_classifier.py](/ai/qa/src/train_classifier.py) | Python | 334 | 50 | 81 | 465 |
+| [ai/qa/test\_classifier.py](/ai/qa/test_classifier.py) | Python | 136 | 14 | 22 | 172 |
+| [ai/qa/test\_farming\_suggestion.py](/ai/qa/test_farming_suggestion.py) | Python | 92 | 12 | 21 | 125 |
+| [ai/qa/test\_qa.py](/ai/qa/test_qa.py) | Python | 50 | 7 | 16 | 73 |
+| [ai/qa/test\_rag.py](/ai/qa/test_rag.py) | Python | 110 | 14 | 23 | 147 |
+| [ai/requirements.txt](/ai/requirements.txt) | pip requirements | 4 | 0 | 0 | 4 |
+| [ai/run.py](/ai/run.py) | Python | 8 | 2 | 2 | 12 |
+| [ai/soil/data/processed/merged\_soil\_data.csv](/ai/soil/data/processed/merged_soil_data.csv) | CSV | 2,439 | 0 | 1 | 2,440 |
+| [ai/soil/data/raw/1\_soil\_data.csv](/ai/soil/data/raw/1_soil_data.csv) | CSV | 2,441 | 0 | 1 | 2,442 |
+| [ai/soil/data/raw/2\_soil\_data.csv](/ai/soil/data/raw/2_soil_data.csv) | CSV | 2,441 | 0 | 1 | 2,442 |
+| [ai/soil/data/raw/3\_soil\_data.csv](/ai/soil/data/raw/3_soil_data.csv) | CSV | 2,441 | 0 | 1 | 2,442 |
+| [ai/soil/data/raw/4\_soil\_data.csv](/ai/soil/data/raw/4_soil_data.csv) | CSV | 2,441 | 0 | 1 | 2,442 |
+| [ai/soil/data/raw/5\_soil\_data.csv](/ai/soil/data/raw/5_soil_data.csv) | CSV | 2,441 | 0 | 1 | 2,442 |
+| [ai/soil/evaluation\_metrics.csv](/ai/soil/evaluation_metrics.csv) | CSV | 5 | 0 | 1 | 6 |
+| [ai/soil/requirements.txt](/ai/soil/requirements.txt) | pip requirements | 7 | 0 | 0 | 7 |
+| [ai/soil/train\_model.py](/ai/soil/train_model.py) | Python | 285 | 45 | 78 | 408 |
+| [backend/.env](/backend/.env) | Properties | 5 | 0 | 1 | 6 |
+| [backend/README-LAN-DISCOVERY.md](/backend/README-LAN-DISCOVERY.md) | Markdown | 61 | 0 | 28 | 89 |
+| [backend/README-SIMULATOR.md](/backend/README-SIMULATOR.md) | Markdown | 105 | 0 | 36 | 141 |
+| [backend/controllers/authController.js](/backend/controllers/authController.js) | JavaScript | 91 | 16 | 16 | 123 |
+| [backend/controllers/conversationController.js](/backend/controllers/conversationController.js) | JavaScript | 275 | 20 | 43 | 338 |
+| [backend/controllers/fieldController.js](/backend/controllers/fieldController.js) | JavaScript | 114 | 20 | 20 | 154 |
+| [backend/controllers/sensorController.js](/backend/controllers/sensorController.js) | JavaScript | 593 | 95 | 87 | 775 |
+| [backend/createTestSensor.js](/backend/createTestSensor.js) | JavaScript | 322 | 17 | 14 | 353 |
+| [backend/middleware/auth.js](/backend/middleware/auth.js) | JavaScript | 27 | 6 | 6 | 39 |
+| [backend/models/Conversation.js](/backend/models/Conversation.js) | JavaScript | 70 | 5 | 5 | 80 |
+| [backend/models/Field.js](/backend/models/Field.js) | JavaScript | 105 | 1 | 4 | 110 |
+| [backend/models/Reading.js](/backend/models/Reading.js) | JavaScript | 30 | 3 | 4 | 37 |
+| [backend/models/Sensor.js](/backend/models/Sensor.js) | JavaScript | 97 | 7 | 9 | 113 |
+| [backend/models/User.js](/backend/models/User.js) | JavaScript | 44 | 2 | 5 | 51 |
+| [backend/package-lock.json](/backend/package-lock.json) | JSON | 2,544 | 0 | 1 | 2,545 |
+| [backend/package.json](/backend/package.json) | JSON | 33 | 0 | 1 | 34 |
+| [backend/routes/auth.js](/backend/routes/auth.js) | JavaScript | 8 | 3 | 5 | 16 |
+| [backend/routes/conversationRoutes.js](/backend/routes/conversationRoutes.js) | JavaScript | 31 | 16 | 10 | 57 |
+| [backend/routes/fields.js](/backend/routes/fields.js) | JavaScript | 19 | 2 | 5 | 26 |
+| [backend/routes/qa.js](/backend/routes/qa.js) | JavaScript | 3 | 2 | 2 | 7 |
+| [backend/routes/sensors.js](/backend/routes/sensors.js) | JavaScript | 37 | 7 | 9 | 53 |
+| [backend/server.js](/backend/server.js) | JavaScript | 51 | 11 | 11 | 73 |
+| [backend/testSimulator.js](/backend/testSimulator.js) | JavaScript | 40 | 20 | 14 | 74 |
+| [backend/testSimulatorAuto.js](/backend/testSimulatorAuto.js) | JavaScript | 106 | 26 | 28 | 160 |
+| [backend/testSimulatorLoop.js](/backend/testSimulatorLoop.js) | JavaScript | 87 | 21 | 25 | 133 |
+| [backend/utils/sensorSimulator.js](/backend/utils/sensorSimulator.js) | JavaScript | 388 | 118 | 46 | 552 |
+| [backend/测试报告.md](/backend/%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A.md) | Markdown | 67 | 0 | 29 | 96 |
+| [frontend/dist/assets/AMapField-BqriZJYL.js](/frontend/dist/assets/AMapField-BqriZJYL.js) | JavaScript | 18 | 0 | 1 | 19 |
+| [frontend/dist/assets/AMapField-Cxm2nuoB.css](/frontend/dist/assets/AMapField-Cxm2nuoB.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/AuthView-1j54z-6p.js](/frontend/dist/assets/AuthView-1j54z-6p.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/AuthView-D1EpBdqD.css](/frontend/dist/assets/AuthView-D1EpBdqD.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/DashboardView-Ck\_xU45V.js](/frontend/dist/assets/DashboardView-Ck_xU45V.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/DashboardView-Dq1neN94.css](/frontend/dist/assets/DashboardView-Dq1neN94.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldDetailView-BItT02by.css](/frontend/dist/assets/FieldDetailView-BItT02by.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldDetailView-BWnaSGqq.js](/frontend/dist/assets/FieldDetailView-BWnaSGqq.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldFormView-0rxJNh2O.css](/frontend/dist/assets/FieldFormView-0rxJNh2O.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldFormView-DmESdaOy.js](/frontend/dist/assets/FieldFormView-DmESdaOy.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldMapView-BhOPAVsk.css](/frontend/dist/assets/FieldMapView-BhOPAVsk.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldMapView-CmxX7f1V.js](/frontend/dist/assets/FieldMapView-CmxX7f1V.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldsView-BTlr0ngh.css](/frontend/dist/assets/FieldsView-BTlr0ngh.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/FieldsView-CSX8bO8x.js](/frontend/dist/assets/FieldsView-CSX8bO8x.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/SensorDetailView-BizR24WV.css](/frontend/dist/assets/SensorDetailView-BizR24WV.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/SensorDetailView-I-hHeAMG.js](/frontend/dist/assets/SensorDetailView-I-hHeAMG.js) | JavaScript | 4 | 0 | 1 | 5 |
+| [frontend/dist/assets/SensorFormView-BaJtjyKS.js](/frontend/dist/assets/SensorFormView-BaJtjyKS.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/SensorFormView-CpzHOkhC.css](/frontend/dist/assets/SensorFormView-CpzHOkhC.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/SensorsView-BzsmPpTH.js](/frontend/dist/assets/SensorsView-BzsmPpTH.js) | JavaScript | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/SensorsView-DyqTToWt.css](/frontend/dist/assets/SensorsView-DyqTToWt.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/api-BqPO\_PAX.js](/frontend/dist/assets/api-BqPO_PAX.js) | JavaScript | 6 | 0 | 1 | 7 |
+| [frontend/dist/assets/index-Brfk6Bdo.js](/frontend/dist/assets/index-Brfk6Bdo.js) | JavaScript | 3 | 14 | 1 | 18 |
+| [frontend/dist/assets/index-CIkJmXQ-.css](/frontend/dist/assets/index-CIkJmXQ-.css) | CSS | 1 | 0 | 1 | 2 |
+| [frontend/dist/assets/index-W4n99xpO.js](/frontend/dist/assets/index-W4n99xpO.js) | JavaScript | 7 | 15 | 1 | 23 |
+| [frontend/dist/index.html](/frontend/dist/index.html) | HTML | 22 | 2 | 1 | 25 |
+| [frontend/index.html](/frontend/index.html) | HTML | 21 | 2 | 0 | 23 |
+| [frontend/package-lock.json](/frontend/package-lock.json) | JSON | 4,039 | 0 | 1 | 4,040 |
+| [frontend/package.json](/frontend/package.json) | JSON | 44 | 0 | 1 | 45 |
+| [frontend/src/App.vue](/frontend/src/App.vue) | vue | 36 | 1 | 7 | 44 |
+| [frontend/src/assets/images/wheat-logo.svg](/frontend/src/assets/images/wheat-logo.svg) | XML | 23 | 4 | 3 | 30 |
+| [frontend/src/components/AMapField.vue](/frontend/src/components/AMapField.vue) | vue | 921 | 1 | 138 | 1,060 |
+| [frontend/src/components/NavBar.vue](/frontend/src/components/NavBar.vue) | vue | 349 | 0 | 52 | 401 |
+| [frontend/src/components/QAPage.vue](/frontend/src/components/QAPage.vue) | vue | 3,347 | 32 | 470 | 3,849 |
+| [frontend/src/config/amap.js](/frontend/src/config/amap.js) | JavaScript | 17 | 15 | 3 | 35 |
+| [frontend/src/main.js](/frontend/src/main.js) | JavaScript | 9 | 1 | 2 | 12 |
+| [frontend/src/router/index.js](/frontend/src/router/index.js) | JavaScript | 98 | 1 | 5 | 104 |
+| [frontend/src/services/api.js](/frontend/src/services/api.js) | JavaScript | 158 | 24 | 26 | 208 |
+| [frontend/src/services/conversationService.js](/frontend/src/services/conversationService.js) | JavaScript | 84 | 9 | 10 | 103 |
+| [frontend/src/services/qaService.js](/frontend/src/services/qaService.js) | JavaScript | 21 | 4 | 4 | 29 |
+| [frontend/src/styles/main.scss](/frontend/src/styles/main.scss) | SCSS | 120 | 8 | 22 | 150 |
+| [frontend/src/styles/markdown.scss](/frontend/src/styles/markdown.scss) | SCSS | 159 | 16 | 29 | 204 |
+| [frontend/src/utils/textFormatter.js](/frontend/src/utils/textFormatter.js) | JavaScript | 81 | 48 | 26 | 155 |
+| [frontend/src/views/AuthView.vue](/frontend/src/views/AuthView.vue) | vue | 393 | 1 | 65 | 459 |
+| [frontend/src/views/DashboardView.vue](/frontend/src/views/DashboardView.vue) | vue | 1,124 | 3 | 161 | 1,288 |
+| [frontend/src/views/FieldDetailView.vue](/frontend/src/views/FieldDetailView.vue) | vue | 2,037 | 6 | 356 | 2,399 |
+| [frontend/src/views/FieldFormView.vue](/frontend/src/views/FieldFormView.vue) | vue | 514 | 1 | 75 | 590 |
+| [frontend/src/views/FieldMapView.vue](/frontend/src/views/FieldMapView.vue) | vue | 613 | 1 | 97 | 711 |
+| [frontend/src/views/FieldsView.vue](/frontend/src/views/FieldsView.vue) | vue | 530 | 1 | 88 | 619 |
+| [frontend/src/views/QAView.vue](/frontend/src/views/QAView.vue) | vue | 9 | 0 | 1 | 10 |
+| [frontend/src/views/SensorDetailView.vue](/frontend/src/views/SensorDetailView.vue) | vue | 2,284 | 11 | 356 | 2,651 |
+| [frontend/src/views/SensorFormView.vue](/frontend/src/views/SensorFormView.vue) | vue | 948 | 3 | 141 | 1,092 |
+| [frontend/src/views/SensorsView.vue](/frontend/src/views/SensorsView.vue) | vue | 651 | 1 | 100 | 752 |
+| [frontend/src/views/SoilMoistureView.vue](/frontend/src/views/SoilMoistureView.vue) | vue | 828 | 2 | 127 | 957 |
+| [frontend/vite.config.js](/frontend/vite.config.js) | JavaScript | 23 | 0 | 1 | 24 |
+
+[Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
